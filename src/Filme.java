@@ -4,15 +4,91 @@ import java.time.LocalDate;
 
 public class Filme {
 
-    public int id;
-    public String nome;
-    public GeneroFilme genero; // isso vira um Enum depois
-    public double duracao;
-    public String idioma; // isso vira um Enum depois
-    public String sinopse;
-    public String distribuidora;
-    public LocalDate dtEstreia;
-    public String elenco;
+    private int id;
+    private String nome;
+    private GeneroFilme genero; // isso vira um Enum depois
+    private double duracao;
+    private String idioma; // isso vira um Enum depois
+    private String sinopse;
+    private String distribuidora;
+    private LocalDate dtEstreia;
+    private String elenco;
+
+    public String getNome() {
+        return nome;
+    }
+
+    public void setNome(String nome) {
+        this.nome = nome;
+    }
+
+    public double getDuracao() {
+        return duracao;
+    }
+
+    public void setDuracao(double duracao) {
+        if (duracao <0 ){
+            System.out.println("Valor Invalido");
+        }else {
+            this.duracao = duracao;
+        }
+    }
+
+    public int getId() {
+        return id;
+    }
+
+    public void setId(int id) {
+        this.id = id;
+    }
+
+    public GeneroFilme getGenero() {
+        return genero;
+    }
+
+    public void setGenero(GeneroFilme genero) {
+        this.genero = genero;
+    }
+
+    public String getIdioma() {
+        return idioma;
+    }
+
+    public void setIdioma(String idioma) {
+        this.idioma = idioma;
+    }
+
+    public String getSinopse() {
+        return sinopse;
+    }
+
+    public void setSinopse(String sinopse) {
+        this.sinopse = sinopse;
+    }
+
+    public String getDistribuidora() {
+        return distribuidora;
+    }
+
+    public void setDistribuidora(String distribuidora) {
+        this.distribuidora = distribuidora;
+    }
+
+    public String getElenco() {
+        return elenco;
+    }
+
+    public void setElenco(String elenco) {
+        this.elenco = elenco;
+    }
+
+    public LocalDate getDtEstreia() {
+        return dtEstreia;
+    }
+
+    public void setDtEstreia(LocalDate dtEstreia) {
+        this.dtEstreia = dtEstreia;
+    }
 
     public Filme(){}
 
