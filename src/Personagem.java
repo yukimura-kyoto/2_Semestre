@@ -66,4 +66,14 @@ public class Personagem {
             return "Morto";
         }
     }
+
+    @Override
+    public String toString() {
+        return "Personagem{" +
+                "nome='" + nome + '\'' +
+                ", vida=" + vida +
+                ", energia=" + energia +
+                ", nivel=" + nivel +
+                '}';
+    }
 }
