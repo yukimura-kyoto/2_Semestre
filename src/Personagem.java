@@ -12,6 +12,14 @@ public class Personagem {
         this.nivel = 1;
     }
 
+    public void setNome(String nome) {
+        this.nome = nome;
+    }
+
+    public void setNivel(int nivel) {
+        this.nivel = nivel;
+    }
+
     public String getNome() {
         return nome;
     }
@@ -58,6 +66,4 @@ public class Personagem {
             return "Morto";
         }
     }
-
-
 }
