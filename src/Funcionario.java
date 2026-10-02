@@ -4,8 +4,8 @@ public class Funcionario {
     private double salario;
 
     public Funcionario(String nome, double salario) {
-        nome = nome;
-        salario = salario;
+        this.nome = nome; // colocar this
+        this.salario = salario; // colocar this
     }
 
     public String getNome() {
@@ -17,11 +17,11 @@ public class Funcionario {
     }
 
     public void aumentarSalario(double percentual) {
-        salario = salario + percentual;
+        salario = salario+((salario/100)*percentual); // calculo errado
     }
 
     public void exibirDados() {
-        System.out.println("Nome: " + nome);
-        System.out.println("Salário: R$ " + salario);
+        System.out.println("Nome: " + getNome()); // get nome
+        System.out.println("Salário: R$ " + getSalario()); // get salario
     }
 }
